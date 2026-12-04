@@ -503,3 +503,18 @@ footer {
         text-align: center;
     }
 }
+
+.project-link {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent-dark);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    transition: 0.3s;
+}
+
+.project-link:hover {
+    color: var(--accent);
+}
