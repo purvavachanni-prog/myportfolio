@@ -518,3 +518,17 @@ footer {
 .project-link:hover {
     color: var(--accent);
 }
+
+/* ---- Added for ScholarSync ---- */
+
+/* two links side by side on a project card */
+.project-link + .project-link {
+    margin-left: 18px;
+}
+
+/* 2x2 project grid on desktop so the 4th card is not alone */
+@media (min-width: 901px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
